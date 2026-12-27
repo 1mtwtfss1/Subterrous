@@ -2,7 +2,7 @@
 name: Integration request
 about: Suggest another mod that this mod should have integration with
 title: "[COMPAT]"
-labels: ''
+labels: integration
 assignees: ''
 
 ---
